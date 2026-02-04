@@ -1,0 +1,24 @@
+Host: https://ya.ru
+Success: 10
+Failed: 0
+Errors: 0
+Min: 1.980s
+Max: 2.309s
+Avg: 2.139s
+----------------------------------------
+Host: https://music.yandex.ru/
+Success: 10
+Failed: 0
+Errors: 0
+Min: 1.473s
+Max: 2.248s
+Avg: 1.794s
+----------------------------------------
+Host: https://www.avito.ru/
+Success: 10
+Failed: 0
+Errors: 0
+Min: 1.700s
+Max: 2.773s
+Avg: 2.276s
+----------------------------------------
